@@ -1,0 +1,24 @@
+ body {
+        background: #f9f9f9;
+        font-family: "Segoe UI", sans-serif;
+      }
+      .text-orange {
+        color: #ff6b00;
+      }
+      .btn-orange {
+        background: #ff6b00;
+        color: white;
+        border: none;
+      }
+      .btn-orange:hover {
+        background: #e65f00;
+      }
+      .cart-card {
+        background: white;
+        border-radius: 14px;
+        padding: 16px;
+        box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+      }
+      img {
+        border-radius: 10px;
+      }

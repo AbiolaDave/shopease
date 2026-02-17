@@ -1,0 +1,175 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: #f9f9f9;
+  color: #333;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+img {
+  width: 100%;
+  display: block;
+  border-radius: 10px;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+  background: #ffffff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: #ff6b00;
+}
+
+nav a {
+  margin-left: 24px;
+  font-weight: 500;
+}
+
+.page-title {
+  padding: 40px 60px 20px;
+}
+
+.page-title h1 {
+  font-size: 40px;
+  margin-bottom: 8px;
+}
+
+.page-title p {
+  color: #666;
+}
+
+.categories {
+  padding: 0 60px 40px;
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.category {
+  padding: 10px 20px;
+  border-radius: 20px;
+  background: #ffffff;
+  border: 1px solid #ddd;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.category.active {
+  background: #ff6b00;
+  color: #ffffff;
+  border-color: #ff6b00;
+}
+
+.products {
+  padding: 0 60px 80px;
+}
+
+.category-section {
+  margin-bottom: 60px;
+}
+
+.category-section h2 {
+  font-size: 28px;
+  margin-bottom: 24px;
+  color: #ff6b00;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.product-card {
+  background: #ffffff;
+  padding: 16px;
+  border-radius: 14px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.product-card img {
+  height: 180px !important;
+  object-fit: cover !important;
+  border-radius: 10px !important;
+}
+
+.product-card h4 {
+  font-size: 16px;
+  margin: 10px 0 4px;
+}
+
+.product-card p {
+  font-size: 14px;
+  color: #666;
+}
+
+.product-card button {
+  margin-top: auto;
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  background: #ff6b00;
+  color: white;
+  font-weight: 500;
+}
+
+.price {
+  color: #ff6b00;
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+footer {
+  padding: 32px 60px;
+  text-align: center;
+  background: #111;
+  color: #aaa;
+}
+
+@media (max-width: 900px) {
+  .product-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  header {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .product-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .page-title h1 {
+    font-size: 32px;
+  }
+}
+.text-orange {
+  color: #ff6b00;
+}
